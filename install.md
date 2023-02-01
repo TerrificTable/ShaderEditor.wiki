@@ -1,5 +1,5 @@
 # How to use/install
-- [Windows]()<br>
+- [Windows](#windows)<br>
 - Linux
 - MacOS
 (you may be able to build the executables for linux and macos but you probably need to change some things in the Makefile to be able to build it correctlty)
