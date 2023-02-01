@@ -1,2 +1,2 @@
 # ShaderEditor wiki
-[How to use/install](install/)
+- [How to use/install](install/)
